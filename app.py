@@ -107,14 +107,13 @@ def main():
     )
 
     st.title("Preferensi Belajar dan Prediksi IPK")
-    st.write("Framework Felder–Silverman · UAS Pembelajaran Mesin")
+    st.write("Framework Felder–Silverman")
 
     try:
         model_klasifikasi, model_regresi = load_models()
     except Exception as error:
         st.error(
-            "Model tidak dapat dimuat. Pastikan kedua file Joblib tersedia"
-            "dan versi library sesuai requirements.txt."
+            "Model tidak dapat dimuat. Pastikan kedua file Joblib tersedia dan versi library sesuai requirements.txt."
         )
         st.caption(str(error))
         st.stop()
@@ -150,8 +149,7 @@ def main():
                 st.success(f"Hasil klasifikasi: {hasil}")
                 st.write(penjelasan.get(hasil, ""))
                 st.caption(
-                    "Prediksi merupakan kategori operasional instrumen kelas,"
-                    "bukan diagnosis atau ukuran kemampuan belajar."
+                    "Prediksi merupakan kategori operasional instrumen kelas, bukan diagnosis atau ukuran kemampuan belajar."
                 )
 
 
