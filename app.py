@@ -120,8 +120,7 @@ def main():
         st.stop()
 
     st.caption(
-        "Skala jawaban: 1 = Sangat Tidak Setuju · 2 = Tidak Setuju ·"
-        "3 = Netral · 4 = Setuju · 5 = Sangat Setuju"
+        "Skala jawaban: 1 = Sangat Tidak Setuju | 2 = Tidak Setuju | 3 = Netral | 4 = Setuju | 5 = Sangat Setuju"
     )
 
     tab_a, tab_b = st.tabs(["Klasifikasi", "Regresi IPK"])
