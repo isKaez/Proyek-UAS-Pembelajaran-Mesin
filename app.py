@@ -118,9 +118,12 @@ def main():
         st.caption(str(error))
         st.stop()
 
-    st.caption(
-        "Skala jawaban: 1 = Sangat Tidak Setuju | 2 = Tidak Setuju | 3 = Netral | 4 = Setuju | 5 = Sangat Setuju"
-    )
+    st.markdown(
+    "<u><b>Skala Jawaban</b></u><br>"
+    "1 = Sangat Tidak Setuju | 2 = Tidak Setuju | "
+    "3 = Netral | 4 = Setuju | 5 = Sangat Setuju",
+    unsafe_allow_html=True
+)
 
     tab_a, tab_b = st.tabs(["Klasifikasi", "Regresi IPK"])
 
