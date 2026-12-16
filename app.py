@@ -179,11 +179,11 @@ def main():
 
                 st.info(
                     "Prediksi ini bukan IPK resmi atau jaminan akademik."
-                    "Model memiliki keterbatasan dalam menjelaskan variasi IPK."
+                    " Model memiliki keterbatasan dalam menjelaskan variasi IPK."
                 )
                 st.caption(
                     "Pada test set UAS, Random Forest Regressor memiliki"
-                    "MAE 0,3673 dan R² -0,0239; belum mengungguli baseline."
+                    " MAE 0,3673 dan R² -0,0239; belum mengungguli baseline."
                 )
 
 
