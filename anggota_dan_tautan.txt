@@ -1,0 +1,20 @@
+UAS PEMBELAJARAN MESIN
+
+ANGGOTA KELOMPOK
+1. Amaragathi Gandhes Nrpaduhita Hendartanto (240712852)
+2. Angelina Tesalonika Yohana (240712821)
+3. Tegar Bima Samudra (240712789)
+
+KONTRIBUSI ANGGOTA
+1. Amaragathi Gandhes Nrpaduhita Hendartanto:
+Pengembangan antarmuka, integrasi model, pengelolaan repository GitHub, deployment aplikasi, dan penyusunan README.
+2. Angelina Tesalonika Yohana:
+Penyempurnaan notebook klasifikasi dan regresi, analisis hasil pemodelan, pengujian aplikasi, serta penyusunan dan finalisasi laporan.
+3. Tegar Bima Samudra:
+Melakukan pengolahan data untuk kebutuhan klasifikasi, pembentukan label kelas, evaluasi kinerja model, serta pemeriksaan terhadap hasil klasifikasi yang diperoleh.
+
+Repository GitHub:
+https://github.com/isKaez/Proyek-UAS-Pembelajaran-Mesin
+
+Aplikasi Streamlit:
+https://proyek-uas-pembelajaran-mesin-kelp-aba.streamlit.app/
